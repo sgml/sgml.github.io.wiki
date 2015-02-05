@@ -1,3 +1,15 @@
+Local:
+ Events
+ Hackathons
+ Workshops
+ Volunteering
+
+National:
+ Contests
+
+International:
+ Testimonials
+
 <pre>
 https://www.linkedin.com/in/joneciakeels
 
