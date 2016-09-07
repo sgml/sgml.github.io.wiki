@@ -10,6 +10,7 @@ National:
 International:
  Testimonials
 
+
 <pre>
 Esther
 https://www.linkedin.com/in/joneciakeels
@@ -47,6 +48,29 @@ https://www.linkedin.com/in/leah-williams-33b9a724
 <pre>
 Daniel
 http://www.linkedin.com/pub/julian-ross/11/18a/b42/en
+</pre>
+
+<pre>
+Moses
+http://www.mercurynews.com/2014/08/28/roy-l-clay-sr-how-a-silicon-valley-tech-pioneer-came-close-to-being-michael-brown/
+
+http://www.paloaltoonline.com/news/2009/01/30/unsung-pioneers-of-high-tech
+
+http://www.rodl.com/customers.html
+
+http://ianthro.com/roy-clay-srsilicon-valley-pioneer
+</pre>
+
+<pre>
+Tribes
+http://oaklandlocal.com/2015/04/24-blacks-in-tech-you-need-to-know/
+http://souloftechnology.com/
+https://www.youtube.com/watch?v=UJrCWcWBD0k
+</pre>
+
+<pre>
+Elijah
+http://www.25hoursaday.com/weblog/
 </pre>
 
 <pre>
