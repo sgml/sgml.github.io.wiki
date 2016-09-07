@@ -46,6 +46,11 @@ https://www.linkedin.com/in/leah-williams-33b9a724
 </pre>
 
 <pre>
+Tamar
+https://medium.com/art-marketing/i-am-an-african-american-female-that-began-her-career-in-tech-at-gtri-fbbda8910b53#.g4niizwfi
+</pre>
+
+<pre>
 Daniel
 http://www.linkedin.com/pub/julian-ross/11/18a/b42/en
 </pre>
@@ -78,4 +83,6 @@ Elisha
 https://www.linkedin.com/in/jaylenbledsoe
 
 https://www.linkedin.com/in/christopher-bell-86abb533
+
+https://nick-black.com/dankwiki/index.php/A_dispatch_from_Terminus
 </pre>
