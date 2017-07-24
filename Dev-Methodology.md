@@ -6,7 +6,7 @@
 
 4.Record review time
 
-5.Measure the complexity
+5.Measure the length or complexity
 
 6.Record defects
 
