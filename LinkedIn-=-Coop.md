@@ -69,6 +69,8 @@ http://ianthro.com/roy-clay-srsilicon-valley-pioneer
 <pre>
 Tribes
 http://oaklandlocal.com/2015/04/24-blacks-in-tech-you-need-to-know/
+https://www.crunchbase.com/organization/spelman-college#section-alumni
+https://www.crunchbase.com/organization/morehouse-college
 http://souloftechnology.com/
 https://www.youtube.com/watch?v=UJrCWcWBD0k
 </pre>
