@@ -71,6 +71,7 @@ Tribes
 http://oaklandlocal.com/2015/04/24-blacks-in-tech-you-need-to-know/
 https://www.crunchbase.com/organization/spelman-college#section-alumni
 https://www.crunchbase.com/organization/morehouse-college
+https://www.crunchbase.com/organization/howard-university/alumni/alumni_image_list#section-alumni
 http://souloftechnology.com/
 https://www.youtube.com/watch?v=UJrCWcWBD0k
 </pre>
